@@ -3,7 +3,7 @@
 # Luis Angel Leal Molina
 ### Desarrollador Full-Stack · Automatización & Análisis de Datos
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-leal-molina)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-leal-molina-180a95454/)
 [![Email](https://img.shields.io/badge/Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Angeldev3001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Angeldev3001)
 
